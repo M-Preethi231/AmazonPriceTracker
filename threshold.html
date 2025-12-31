@@ -1,0 +1,18 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Set Threshold</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Set Your Price Threshold</h2>
+        <p><strong>{{ product.title }}</strong></p>
+        <img src="{{ product.image }}" width="200">
+        <p>Current Price: ₹{{ product.price }}</p><form method="POST">
+        <input type="number" name="threshold" step="0.01" placeholder="Enter threshold price" required>
+        <button type="submit">Track This Product</button>
+    </form>
+</div>
+
+</body>
+</html>

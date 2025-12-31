@@ -1,0 +1,17 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Tracking Confirmed</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>You're now tracking:</h2>
+        <p><strong>{{ product.title }}</strong></p>
+        <img src="{{ product.image }}" width="200">
+        <p>Current Price: ₹{{ product.price }}</p>
+        <p>You'll get email alerts when the price drops below ₹{{ product.threshold }}</p>
+        <p><a href="{{ url_for('dashboard') }}">Back to Dashboard</a></p>
+    </div>
+</body>
+</html>
+
